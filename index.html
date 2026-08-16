@@ -1,0 +1,402 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>The Akshitha Archives</title>
+
+    <link
+        rel="stylesheet"
+        href="style.css"
+    >
+
+</head>
+
+<body>
+
+    <!-- =====================================================
+         INTRO SCREEN
+    ====================================================== -->
+
+    <section id="intro" class="intro">
+
+        <h1>
+            THE AKSHITHA ARCHIVES
+        </h1>
+
+        <h3>
+            CASE FILE : XXI
+        </h3>
+
+        <p>
+            One archive has remained unopened
+            for twenty-one years.
+        </p>
+
+        <div class="line"></div>
+
+        <button id="enter">
+            OPEN THE ARCHIVE
+        </button>
+
+    </section>
+
+
+    <!-- =====================================================
+         MAIN ARCHIVE ROOM
+    ====================================================== -->
+
+    <section
+        id="archive-room"
+        class="hidden"
+    >
+
+        <!-- HEADER -->
+
+        <div class="archive-header">
+
+            <h1>
+                THE ARCHIVES
+            </h1>
+
+            <p class="subtitle">
+                ARCHIVE REFERENCE • AK-210729
+            </p>
+
+        </div>
+
+
+        <!-- RECOVERY PROGRESS -->
+
+        <div class="progress-container">
+
+            <p>
+                Archive Recovery Progress
+            </p>
+
+            <div class="progress-bar">
+
+                <div id="progress-fill"></div>
+
+            </div>
+
+            <span id="progress-text">
+                0%
+            </span>
+
+        </div>
+
+
+        <!-- =================================================
+             ARCHIVE GRID
+        ================================================== -->
+
+        <div class="folder-grid">
+
+            <!-- ARCHIVE I -->
+
+            <div
+                class="folder"
+                id="photos"
+            >
+
+                <img
+                    src="assets/photo.png"
+                    class="icon"
+                    alt="Photo Archive"
+                >
+
+                <h2>
+                    Photo Archive
+                </h2>
+
+                <p>
+                    Archive I
+                </p>
+
+            </div>
+
+
+            <!-- ARCHIVE II -->
+
+            <div
+                class="folder"
+                id="objects"
+            >
+
+                <img
+                    src="assets/book.png"
+                    class="icon"
+                    alt="Library"
+                >
+
+                <h2>
+                    Library
+                </h2>
+
+                <p>
+                    Archive II
+                </p>
+
+            </div>
+
+
+            <!-- ARCHIVE III -->
+
+            <div
+                class="folder"
+                id="music"
+            >
+
+                <img
+                    src="assets/gram.png"
+                    class="icon"
+                    alt="Gramophone"
+                >
+
+                <h2>
+                    Gramophone
+                </h2>
+
+                <p>
+                    Archive III
+                </p>
+
+            </div>
+
+
+            <!-- ARCHIVE IV -->
+
+            <div
+                class="folder"
+                id="terminal"
+            >
+
+                <img
+                    src="assets/pocket.png"
+                    class="icon"
+                    alt="Terminal"
+                >
+
+                <h2>
+                    Terminal
+                </h2>
+
+                <p>
+                    Archive IV
+                </p>
+
+            </div>
+
+
+            <!-- FINAL ARCHIVE -->
+
+            <div
+                class="folder"
+                id="gift"
+            >
+
+                <img
+                    src="assets/gift.png"
+                    class="icon"
+                    alt="Final Archive"
+                >
+
+                <h2>
+                    Final Archive
+                </h2>
+
+                <p>
+                    CLASSIFIED
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- =====================================================
+         RECOVERY POPUP
+    ====================================================== -->
+
+    <div
+        id="popup"
+        class="hidden"
+    >
+
+        <div class="popup-content">
+
+            <button id="close-popup">
+                ✕
+            </button>
+
+            <div id="popup-body"></div>
+
+        </div>
+
+    </div>
+
+
+    <!-- =====================================================
+         ARCHIVE II — SCRAPBOOK
+         Hidden until Library is opened
+    ====================================================== -->
+
+    <section
+        id="library-page"
+        class="hidden"
+    >
+
+        <div class="scrapbook">
+
+            <!-- RETURN -->
+
+            <button
+                id="back-library"
+                class="back-btn"
+            >
+                ← Return
+            </button>
+
+
+            <!-- LABEL -->
+
+            <div class="scrapbook-label">
+
+                ARCHIVE II • MEMORY COLLECTION
+
+            </div>
+
+
+            <!-- =================================================
+                 OPEN SCRAPBOOK
+            ================================================== -->
+
+            <div class="scrapbook-book">
+
+                <!-- LEFT PAGE -->
+
+                <div class="scrap-page left-page">
+
+                    <div class="paperclip">
+                        ⌇
+                    </div>
+
+                    <div class="archive-number">
+                        MEMORY FRAGMENT
+                    </div>
+
+                    <div class="scrap-photo">
+                        ✦
+                    </div>
+
+                    <div class="tape tape-left"></div>
+
+                    <p class="hand-note">
+                        Some memories<br>
+                        deserve more<br>
+                        than a folder.
+                    </p>
+
+                    <div class="page-number">
+                        01
+                    </div>
+
+                </div>
+
+
+                <!-- SPINE -->
+
+                <div class="book-spine"></div>
+
+
+                <!-- RIGHT PAGE -->
+
+                <div
+                    class="scrap-page right-page"
+                    id="scrapPage"
+                >
+
+                    <div
+                        class="archive-number"
+                        id="memoryNumber"
+                    >
+                        MEMORY #01
+                    </div>
+
+                    <h2 id="memoryTitle">
+                        Every archive begins with a story.
+                    </h2>
+
+                    <div class="memory-divider"></div>
+
+                    <p id="bookText">
+                        And some stories become important
+                        simply because of the people inside them.
+                    </p>
+
+                    <div class="stamp">
+                        RECOVERED
+                    </div>
+
+                    <div
+                        class="page-number"
+                        id="pageNumber"
+                    >
+                        02
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- PAGE CONTROL -->
+
+                 <div class="scrap-controls">
+
+    <button
+        id="next-page"
+        class="turn-page"
+    >
+        Turn Page →
+    </button>
+
+</div>
+
+
+<div class="library-bible-entry">
+
+    <button
+        id="openBible"
+        class="bible-entry-btn"
+    >
+        ✦ BIBLE
+    </button>
+
+    <p>
+        A different kind of archive.
+    </p>
+
+</div>
+    
+</section>
+
+    <!-- =====================================================
+         JAVASCRIPT
+    ====================================================== -->
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>

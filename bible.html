@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Scripture Archive</title>
+
+    <link rel="stylesheet" href="bible.css">
+</head>
+
+<body>
+
+    <main class="scripture-app">
+
+        <!-- INTRO -->
+        <section id="introScreen" class="screen active">
+
+            <div class="scripture-symbol">✦</div>
+
+            <div class="archive-label">
+                LIBRARY // SCRIPTURE ARCHIVE
+            </div>
+
+            <h1>
+                A QUIET PLACE<br>
+                TO RETURN TO.
+            </h1>
+
+            <p class="intro-text">
+                Perhaps there is something on your heart today.
+            </p>
+
+            <p class="intro-subtext">
+                You may write it down.<br>
+                Or you may simply stay.
+            </p>
+
+            <textarea
+                id="journalInput"
+                placeholder="Write whatever is on your heart..."
+                maxlength="1200"
+            ></textarea>
+
+            <div class="intro-actions">
+
+                <button id="searchScriptureBtn">
+                    SEARCH SCRIPTURE
+                </button>
+
+                <button
+                    id="skipJournalBtn"
+                    class="secondary-btn"
+                >
+                    I DON'T KNOW — SHOW ME
+                </button>
+
+            </div>
+
+            <p class="privacy-note">
+                Your words remain in this browser.
+            </p>
+
+        </section>
+
+
+        <!-- LOADING -->
+        <section id="loadingScreen" class="screen">
+
+            <div class="loading-symbol">
+                ✦
+            </div>
+
+            <p>
+                SEARCHING THE SCRIPTURES...
+            </p>
+
+            <div class="loading-line"></div>
+
+        </section>
+
+
+        <!-- SCRIPTURE -->
+        <section id="scriptureScreen" class="screen">
+
+            <div class="scripture-top">
+
+                <div class="archive-label">
+                    DAILY SCRIPTURE
+                </div>
+
+                <div id="todayLabel" class="today-label">
+                    TODAY
+                </div>
+
+            </div>
+
+
+            <article class="scripture-card">
+
+                <div class="card-symbol">
+                    ✦
+                </div>
+
+                <div
+                    id="scriptureReference"
+                    class="scripture-reference"
+                >
+                    Loading...
+                </div>
+
+                <div
+                    id="scriptureText"
+                    class="scripture-text"
+                >
+                    Loading Scripture...
+                </div>
+
+            </article>
+
+
+            <section class="meaning-card">
+
+                <div class="section-label">
+                    MEANING
+                </div>
+
+                <p id="meaningText">
+                    Loading meaning...
+                </p>
+
+            </section>
+
+
+            <section class="reflection-card">
+
+                <div class="section-label">
+                    A THOUGHT FOR TODAY
+                </div>
+
+                <p id="reflectionText">
+                    Loading reflection...
+                </p>
+
+            </section>
+
+
+            <div class="scripture-actions">
+
+                <button id="newScriptureBtn">
+                    ANOTHER PASSAGE
+                </button>
+
+                <button
+                    id="returnLibraryBtn"
+                    class="secondary-btn"
+                >
+                    RETURN TO LIBRARY
+                </button>
+
+            </div>
+
+        </section>
+
+
+        <!-- ERROR -->
+        <section id="errorScreen" class="screen">
+
+            <div class="error-symbol">
+                ✦
+            </div>
+
+            <h2>
+                THE ARCHIVE COULD NOT<br>
+                REACH THE SCRIPTURES.
+            </h2>
+
+            <p>
+                Please check your internet connection
+                and try again.
+            </p>
+
+            <button id="retryBtn">
+                TRY AGAIN
+            </button>
+
+            <button
+                id="errorReturnBtn"
+                class="secondary-btn"
+            >
+                RETURN TO LIBRARY
+            </button>
+
+        </section>
+
+    </main>
+
+    <script src="bible.js"></script>
+
+</body>
